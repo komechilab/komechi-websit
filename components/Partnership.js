@@ -32,6 +32,7 @@ export default function Partnership({ data }) {
 
   return (
     <section
+      id="partnership"
       className="relative bg-slate-900 bg-cover bg-center py-12 sm:py-20"
       style={{
         backgroundImage: `linear-gradient(rgba(8,13,28,0.85), rgba(8,13,28,0.9)), url(${data.backgroundImage})`,

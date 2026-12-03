@@ -1,6 +1,6 @@
 export default function QuickLinks({ data }) {
   return (
-    <section className="mx-auto max-w-6xl px-6 py-16">
+    <section id="quick" className="scroll-mt-20 mx-auto max-w-6xl px-6 py-16">
       <h2 className="text-center text-2xl font-extrabold text-slate-900">
         {data.title}
       </h2>

@@ -1,7 +1,7 @@
 // 메인 화면: 어떤 회사인지 한눈에 (정체성 한 문장 → 하는 일 3가지 → 핵심 숫자)
 export default function HomeOverview({ data }) {
   return (
-    <section className="bg-slate-50 py-14 sm:py-20">
+    <section id="overview" className="scroll-mt-20 bg-slate-50 py-14 sm:py-20">
       <div className="mx-auto max-w-6xl px-6">
         <p className="text-center text-sm font-bold tracking-wide text-blue-600">
           {data.eyebrow}

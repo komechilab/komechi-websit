@@ -1,6 +1,6 @@
 export default function Location({ data }) {
   return (
-    <section className="mx-auto max-w-6xl px-6 py-12 sm:py-20">
+    <section id="location" className="scroll-mt-20 mx-auto max-w-6xl px-6 py-12 sm:py-20">
       <div className="text-center">
         <p className="text-sm font-bold tracking-wide text-blue-600">
           {data.eyebrow}

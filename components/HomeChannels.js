@@ -7,7 +7,7 @@ const STYLE = {
 
 export default function HomeChannels({ data }) {
   return (
-    <section className="mx-auto max-w-6xl px-6 py-12 sm:py-16">
+    <section id="channels" className="scroll-mt-20 mx-auto max-w-6xl px-6 py-12 sm:py-16">
       <p className="text-center text-sm font-bold tracking-wide text-blue-600">{data.eyebrow}</p>
       <h2 className="mt-2 text-center text-[1.4rem] font-extrabold text-slate-900 sm:text-3xl">{data.title}</h2>
       <div className="mt-8 grid gap-4 md:grid-cols-3">

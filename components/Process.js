@@ -1,6 +1,6 @@
 export default function Process({ data }) {
   return (
-    <section className="bg-gray-50 py-12 sm:py-20">
+    <section id="process" className="scroll-mt-20 bg-gray-50 py-12 sm:py-20">
       <div className="mx-auto max-w-6xl px-6">
         <div className="text-center">
           <p className="text-sm font-bold tracking-wide text-blue-600">

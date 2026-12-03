@@ -6,6 +6,7 @@ import HomeOverview from "@/components/HomeOverview";
 import QuickLinks from "@/components/QuickLinks";
 import HomeChannels from "@/components/HomeChannels";
 import Footer from "@/components/Footer";
+import SideNav from "@/components/SideNav";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
         <QuickLinks data={data.quickLinks} />
         <HomeChannels data={data.channels} />
       </main>
+      <SideNav items={[{ id: "overview", label: "회사 한눈에" }, { id: "quick", label: "바로가기" }, { id: "channels", label: "채널" }]} />
       <Footer data={data.footer} />
     </>
   );

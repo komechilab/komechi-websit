@@ -93,3 +93,6 @@ body { word-break: keep-all; overflow-wrap: break-word; }
 /* 떠 있는 채널 버튼: 은은하게 퍼지는 빛 */
 @keyframes fabPulse { 0% { box-shadow: 0 0 0 0 rgba(37,99,235,.45); } 70% { box-shadow: 0 0 0 14px rgba(37,99,235,0); } 100% { box-shadow: 0 0 0 0 rgba(37,99,235,0); } }
 .fab-pulse { animation: fabPulse 2.4s ease-out infinite; }
+
+/* 옆 바로가기로 이동할 때 상단 메뉴에 제목이 가리지 않게 */
+main section[id] { scroll-margin-top: 5rem; }

@@ -1,13 +1,13 @@
-import VideoSideNav from "@/components/VideoSideNav";
+import SideNav from "@/components/SideNav";
 
 // 영상 페이지: 도료(용도)별로 유튜브 영상 카드를 묶어 보여 준다. 내용은 content/data.json의 videos에서 관리한다.
 export default function VideoGallery({ data, channelHref }) {
   const groups = data.groups.map((g, i) => ({ ...g, slug: `v${i}` }));
   return (
     <>
-      <VideoSideNav groups={groups.map(({ slug, key }) => ({ slug, key }))} />
+      <SideNav label="영상 묶음 바로가기" items={groups.map(({ slug, key }) => ({ id: slug, label: key }))} />
       {groups.map((group) => (
-        <section key={group.name} id={group.slug} className="scroll-mt-20 bg-white py-12 pr-14 sm:py-16 sm:pr-24 even:bg-slate-50 lg:pr-6">
+        <section key={group.name} id={group.slug} className="scroll-mt-20 bg-white py-12 sm:py-16 sm:pr-24 even:bg-slate-50 lg:pr-6">
           <div className="mx-auto max-w-6xl px-5 sm:px-6">
             <div className="mb-6 flex flex-col gap-1 sm:mb-8">
               <h2 className="text-xl font-extrabold text-slate-900 sm:text-2xl">{group.name}</h2>
