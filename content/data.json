@@ -683,16 +683,7 @@
         ],
         "cardUrl": "/card/chojinwoo"
       }
-    ],
-    "download": {
-      "eyebrow": "COMPANY PROFILE",
-      "title": "회사소개서 다운로드",
-      "description": "세라엑스(ceraX) 제품군과 시험 결과, 생산 · 품질 관리, 협력 네트워크, 경영컨설팅 · PM까지 한 권에 담았습니다.",
-      "href": "/files/komechi-company-profile-2026.pdf",
-      "fileName": "C&L코메치연구소_회사소개서_2026.pdf",
-      "meta": "PDF · 18쪽 · 약 1.8MB",
-      "button": "PDF 내려받기"
-    }
+    ]
   },
   "overview": {
     "eyebrow": "한눈에 보는 C&L 코메치 연구소",

@@ -26,7 +26,7 @@ export default function AboutPage() {
         <Partnership data={data.partnership} />
         <Location data={data.location} />
       </main>
-      <SideNav items={[{ id: "about", label: "회사 소개" }, { id: "ceo", label: "대표·회사소개서" }, { id: "partnership", label: "협력 파트너" }, { id: "location", label: "오시는 길" }]} />
+      <SideNav items={[{ id: "about", label: "회사 소개" }, { id: "ceo", label: "대표" }, { id: "partnership", label: "협력 파트너" }, { id: "location", label: "오시는 길" }]} />
       <Footer data={data.footer} />
     </>
   );
